@@ -4,6 +4,7 @@ import 'package:movie_app/core/routing/router_generation.dart';
 
 class MovieApp extends StatelessWidget {
   const MovieApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return ScreenUtilInit(
