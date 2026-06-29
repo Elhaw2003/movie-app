@@ -1,0 +1,29 @@
+import 'package:flutter/material.dart';
+
+extension Navigation on BuildContext {
+  Future<void> pushNamed(
+    BuildContext context,
+    String routeName, {
+    Object? arguments,
+  }) {
+    return Navigator.pushNamed(context, routeName, arguments: arguments);
+  }
+
+  Future<dynamic> pushReplaceMent(String routName, {Object? arguments}) {
+    return Navigator.of(
+      this,
+    ).pushReplacementNamed(routName, arguments: arguments);
+  }
+
+  Future<dynamic> pushNamedAndRemoveUntil(
+    String routName, {
+    Object? arguments,
+    required RoutePredicate routePredicate,
+  }) {
+    return Navigator.of(
+      this,
+    ).pushNamedAndRemoveUntil(routName, routePredicate, arguments: arguments);
+  }
+
+  void pop() => Navigator.of(this).pop();
+}

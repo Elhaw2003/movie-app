@@ -1,3 +1,3 @@
 class AppRoutes {
-  static const String landingScreen = "landingScreen";
+  static const String landingScreen = "/landingScreen";
 }
